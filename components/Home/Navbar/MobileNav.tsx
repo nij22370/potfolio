@@ -29,10 +29,14 @@ const MobileNav = ({ showNav, closeNav }: Props) => {
           );
         })}
         {/* cross icon  */}
-        <CgClose
+        <button
+          type="button"
           onClick={closeNav}
-          className="absolute top-[0.7rem] right-[1.4rem] sm:w-8 sm:h-8 w-6 h-6 cursor-pointer text-[var(--color-text-primary)]"
-        />
+          aria-label="Close menu"
+          className="absolute right-4 top-[calc(var(--spacing-nav-height)/2-1.25rem)] flex h-10 w-10 cursor-pointer items-center justify-center text-[var(--color-text-primary)]"
+        >
+          <CgClose className="h-6 w-6" />
+        </button>
       </div>
     </div>
   );

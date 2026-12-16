@@ -40,7 +40,7 @@
 }
 
 :root {
-  /* ── Spacing (MUST stay in :root — putting in @theme overrides Tailwind's spacing scale) ── */
+  /* ── Spacing (MUST stay in :root - putting in @theme overrides Tailwind's spacing scale) ── */
   --spacing-xs: 4px;
   --spacing-sm: 6px;
   --spacing-md: 8px;
@@ -56,7 +56,7 @@
   --spacing-8xl: 64px;
   --spacing-9xl: 80px;
   --spacing-10xl: 96px;
-  --spacing-nav-height: 102.4px;
+  --spacing-nav-height: 72px;
 
   /* Default semantic text colors (fallback to dark mode) */
   --text-heading: #f8fafc;
@@ -65,6 +65,13 @@
   --text-accent: #60a5fa;
 }
 
+
+/* Taller navbar from tablet up. Section scroll offsets and the hero particles read this value. */
+@media (min-width: 768px) {
+  :root {
+    --spacing-nav-height: 102.4px;
+  }
+}
 
 /* Dark theme */
 .dark {
