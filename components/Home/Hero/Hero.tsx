@@ -3,6 +3,7 @@ import React, { useEffect, type MouseEvent } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { BsArrowRight } from "react-icons/bs";
+import { scrollToSection } from "@/lib/scroll";
 import ParticlesHero from "./ParticleBackground";
 import AOS from 'aos';
 import 'aos/dist/aos.css';
@@ -14,7 +15,7 @@ const Hero = () => {
 
   const handleViewWork = (e: MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+    scrollToSection("projects");
   };
 
   return (

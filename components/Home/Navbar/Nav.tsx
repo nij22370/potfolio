@@ -1,6 +1,7 @@
 "use client";
 
 import { NavLinks } from "@/constant/constant";
+import { scrollToSection } from "@/lib/scroll";
 import { useEffect, useState } from "react";
 import { FaCode } from "react-icons/fa";
 import Link from "next/link";
@@ -56,10 +57,7 @@ const Nav = ({ openNav }: Props) => {
 
   const handleNavClick = (sectionId: string) => {
     setActiveSection(sectionId);
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
+    scrollToSection(sectionId);
   };
 
   return (
