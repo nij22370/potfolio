@@ -1,13 +1,10 @@
 "use client";
 import React from "react";
 import { BiEnvelope, BiMap } from "react-icons/bi";
-import {
-  FaGithub,
-  FaLinkedinIn,
-} from "react-icons/fa";
 import Section from "@/components/shared/section";
 import SectionHeading from "@/components/shared/section-heading";
-import { CARD, CARD_PADDING, ICON_BUTTON } from "@/lib/styles/surfaces";
+import SocialLinks from "@/components/shared/social-links";
+import { CARD, CARD_PADDING } from "@/lib/styles/surfaces";
 import { CARD_TEXT, CARD_TITLE } from "@/lib/styles/typography";
 
 import { ContactForm } from "./ContactForm";
@@ -47,26 +44,7 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="flex gap-3">
-            <a
-              href="https://github.com/nij22370"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-              className={ICON_BUTTON}
-            >
-              <FaGithub className="text-xl text-[var(--text-heading)]" />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/sandesh-dhakal-432420365"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className={ICON_BUTTON}
-            >
-              <FaLinkedinIn className="text-xl text-[var(--text-heading)]" />
-            </a>
-          </div>
+          <SocialLinks />
         </div>
 
         {/* Right side: form */}
