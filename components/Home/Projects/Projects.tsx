@@ -89,14 +89,6 @@ const projects: Project[] = [
   },
   {
     id: 6,
-    title: "This Portfolio",
-    shortDesc: "Modern portfolio with Framer Motion animations",
-    tags: ["Next.js", "React", "Framer Motion"],
-    github: "https://github.com/nij22370/potfolio",
-    illustration: "browser",
-  },
-  {
-    id: 7,
     title: "AskAnthing: RAG Chatbot",
     shortDesc:
       "AI-powered chatbot using Retrieval-Augmented Generation. Indexes documents into Upstash Vector, retrieves relevant chunks at query time, and streams answers via Groq LLM.",
