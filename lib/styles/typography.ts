@@ -6,6 +6,9 @@
 /** Small uppercase label. Add your own margin, or use `EYEBROW` above a section title. */
 export const EYEBROW_TEXT = "text-sm font-medium uppercase tracking-widest text-[var(--text-accent)]";
 
+/** Gap between a section heading block and the content below it. */
+export const SECTION_HEADER_GAP = "mb-8 md:mb-12";
+
 /** Eyebrow above a section title. */
 export const EYEBROW = `mb-3 ${EYEBROW_TEXT}`;
 

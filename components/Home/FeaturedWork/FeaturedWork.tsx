@@ -88,7 +88,7 @@ export default function FeaturedWork() {
           >
             <div className="grid grid-cols-1 lg:grid-cols-2">
               {/* Left: illustration */}
-              <div className={`${CARD_PADDING} flex items-center justify-center border-accent/10 lg:border-r`}>
+              <div className={`${CARD_PADDING} flex items-center justify-center border-b border-accent/10 lg:border-b-0 lg:border-r`}>
                 <div className="w-full">
                   <ProjectIllustration type={work.illustration} size="large" />
                 </div>

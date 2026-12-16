@@ -136,12 +136,12 @@ export default function Projects() {
             </a>
 
             {/* Illustration panel */}
-            <div className="p-6 pb-0">
+            <div className="p-5 pb-0 md:p-6 md:pb-0">
               <ProjectIllustration type={project.illustration} size="small" />
             </div>
 
             {/* Card content */}
-            <div className="flex flex-1 flex-col p-6 pt-5">
+            <div className="flex flex-1 flex-col p-5 pt-4 md:p-6 md:pt-5">
               <h3 className={`${CARD_TITLE} mb-2`}>{project.title}</h3>
               <p className={`${CARD_TEXT} mb-4`}>{project.shortDesc}</p>
 

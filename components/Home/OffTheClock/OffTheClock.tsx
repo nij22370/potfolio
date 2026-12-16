@@ -5,7 +5,7 @@ import { BiFootball, BiTrophy, BiMusic, BiMap, BiBrain } from "react-icons/bi";
 
 import Section from "@/components/shared/section";
 import { CARD, CARD_GRID, CARD_PADDING } from "@/lib/styles/surfaces";
-import { CARD_TEXT, CARD_TITLE, EYEBROW_TEXT } from "@/lib/styles/typography";
+import { CARD_TEXT, CARD_TITLE, EYEBROW_TEXT, SECTION_HEADER_GAP } from "@/lib/styles/typography";
 
 const interests = [
   {
@@ -43,7 +43,7 @@ export default function OffTheClock() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.5, ease: "easeOut" }}
-        className={`${EYEBROW_TEXT} mb-12 text-center`}
+        className={`${EYEBROW_TEXT} ${SECTION_HEADER_GAP} text-center`}
       >
         Clocked Out
       </motion.p>

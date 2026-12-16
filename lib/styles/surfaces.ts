@@ -4,7 +4,7 @@
 export const CARD = "rounded-3xl border border-accent/20 bg-[var(--color-surface)]";
 
 /** Inner padding of every card. */
-export const CARD_PADDING = "p-6";
+export const CARD_PADDING = "p-5 md:p-6";
 
 /** Hover state for cards that are not lifted by `motion`. */
 export const CARD_HOVER = "transition-all duration-300 hover:border-accent/40";
