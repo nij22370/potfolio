@@ -3,7 +3,6 @@ import React from "react";
 import { BiEnvelope, BiMap } from "react-icons/bi";
 import Section from "@/components/shared/section";
 import SectionHeading from "@/components/shared/section-heading";
-import SocialLinks from "@/components/shared/social-links";
 import { CARD, CARD_PADDING } from "@/lib/styles/surfaces";
 import { CARD_TEXT, CARD_TITLE } from "@/lib/styles/typography";
 
@@ -43,8 +42,6 @@ export default function Contact() {
               <span className="text-base text-[var(--text-body)]">Lalitpur, Nepal</span>
             </div>
           </div>
-
-          <SocialLinks />
         </div>
 
         {/* Right side: form */}
