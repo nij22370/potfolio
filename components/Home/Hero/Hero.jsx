@@ -13,9 +13,9 @@ const Hero = () => {
   }, []);
 
   return (
-    <div id="home" className="relative min-h-screen flex items-center justify-center text-[var(--color-text-primary)] overflow-hidden flex-col bg-[var(--color-canvas)]">
+    <div id="home" className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[var(--color-canvas)] py-24 text-[var(--color-text-primary)]">
       <ParticlesHero />
-      <div className="relative z-10 flex flex-col items-center px-4 max-w-6xl mx-auto">
+      <div className="relative z-10 mx-auto flex max-w-6xl flex-col items-center px-6">
         {/* Profile Image Container */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -43,7 +43,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.15, ease: "easeOut" }}
-          className="text-[40px] sm:text-[50px] md:text-[60px] lg:text-[84px] font-semibold leading-[84px] text-center tracking-[-1.2px] mt-[var(--spacing-6xl)]"
+          className="mt-8 text-center text-[40px] font-semibold leading-[1.1] tracking-[-1.2px] sm:text-[50px] md:text-[60px] lg:text-[84px]"
         >
           Hi, I&apos;m{" "}
           <span className="text-[var(--text-accent)]">Sandesh Dhakal</span>
@@ -53,7 +53,7 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
-          className="mt-[var(--spacing-xl)] text-[var(--font-body-regular)] text-[var(--color-text-secondary)] text-center font-normal max-w-2xl leading-relaxed"
+          className="mt-4 max-w-2xl text-center text-lg font-normal leading-relaxed text-[var(--color-text-secondary)]"
         >
           Frontend Developer based in Lalitpur, Nepal. I build responsive, interactive, and engaging digital experiences with Next.js, React, and TypeScript.
         </motion.h2>
@@ -62,12 +62,12 @@ const Hero = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.45, ease: "easeOut" }}
-          className="mt-[var(--spacing-5xl)] flex flex-col sm:flex-row gap-[var(--spacing-base)] items-center"
+          className="mt-8 flex flex-col items-center gap-3 sm:flex-row"
         >
           <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="px-[var(--spacing-2xl)] py-[var(--spacing-base)] bg-[#3E7BFA] hover:bg-[#6095FF] transition-all duration-300 cursor-pointer rounded-[var(--radius-pill)] text-[var(--font-body-base)] font-medium text-[var(--color-text-on-accent)]"
+            className="cursor-pointer rounded-full bg-accent px-6 py-3 text-base font-medium text-[var(--color-text-on-accent)] transition-all duration-300 hover:bg-accent-hover"
           >
             <span>View my work</span>
             <BsArrowRight className="inline-block ml-2 w-5 h-5" />
@@ -78,7 +78,7 @@ const Hero = () => {
             href="https://github.com/nij22370"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-[var(--spacing-2xl)] py-[var(--spacing-base)] border border-[#3E7BFA]/30 hover:border-[#3E7BFA]/60 transition-all duration-300 rounded-[var(--radius-pill)] text-[var(--font-body-base)] font-medium text-[var(--color-text-primary)]"
+            className="rounded-full border border-accent/30 px-6 py-3 text-base font-medium text-[var(--color-text-primary)] transition-all duration-300 hover:border-accent/60"
           >
             GitHub
           </motion.a>

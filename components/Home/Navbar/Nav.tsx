@@ -74,10 +74,7 @@ const Nav = ({ openNav }: Props) => {
           <div className="w-10 h-10 bg-[#3E7BFA] rounded-[var(--radius-pill)] flex items-center justify-center">
             <FaCode className="w-5 h-5 text-[var(--color-text-on-accent)]" />
           </div>
-          <h1 
-            className="text-[var(--font-heading-md)] hidden sm:block md:text-[var(--font-heading-lg)] font-bold"
-            style={{ color: theme === 'dark' ? '#60a5fa' : '#3b82f6' }}
-          >
+          <h1 className="hidden text-2xl font-bold text-[var(--text-accent)] sm:block">
             Sandesh
           </h1>
         </div>
@@ -92,7 +89,7 @@ const Nav = ({ openNav }: Props) => {
                     e.preventDefault();
                     handleNavClick(link.id);
                   }}
-              className={`relative text-[var(--font-body-base)] font-medium transition-all duration-300 ${
+              className={`relative text-base font-medium transition-all duration-300 ${
                 activeSection === link.id ? "text-[var(--text-accent)]" : "text-[var(--text-muted)]"
               } hover:text-[var(--text-heading)]`}
             >
@@ -127,7 +124,7 @@ const Nav = ({ openNav }: Props) => {
           <a
             href="/Sandesh_Dhakal_CV_ATS.pdf"
             download
-            className="px-[var(--spacing-2xl)] py-[var(--spacing-sm)] text-[var(--font-label-medium)] cursor-pointer rounded-[var(--radius-pill)] bg-[#3E7BFA] hover:bg-[#6095FF] text-[var(--color-text-on-accent)] transition flex items-center space-x-[var(--spacing-sm)] font-medium"
+            className="flex cursor-pointer items-center gap-2 rounded-full bg-accent px-5 py-2 text-sm font-medium text-[var(--color-text-on-accent)] transition hover:bg-accent-hover"
           >
             <BiDownload className="w-5 h-5" />
             <span>Download CV</span>

@@ -2,6 +2,8 @@
 import React, { useEffect, useState } from "react";
 import { motion, useInView } from "framer-motion";
 
+import Section from "@/components/shared/section";
+
 // Real computable stats based on the data provided
 const statsData = [
   { label: "Projects Shipped", value: 6 },
@@ -43,7 +45,7 @@ const StatCounter = ({ value, label }: { value: number; label: string }) => {
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.6, ease: "easeOut" }}
       >
-        <span className="text-[var(--font-heading-xl)] font-bold text-[var(--text-heading)] leading-none">
+        <span className="text-4xl font-bold leading-none text-[var(--text-heading)] md:text-5xl">
           {displayCount}
         </span>
       </motion.div>
@@ -52,7 +54,7 @@ const StatCounter = ({ value, label }: { value: number; label: string }) => {
         whileInView={{ opacity: 1 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.6, delay: 0.3, ease: "easeOut" }}
-        className="text-[var(--text-accent)] text-[var(--font-body-base)] mt-[var(--spacing-sm)]"
+        className="mt-2 text-base text-[var(--text-accent)]"
       >
         {label}
       </motion.p>
@@ -62,14 +64,12 @@ const StatCounter = ({ value, label }: { value: number; label: string }) => {
 
 export default function Stats() {
   return (
-    <section className="py-24 bg-[var(--color-canvas)] border-y border-[#3E7BFA]/10">
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-[var(--spacing-md)]">
-          {statsData.map((stat, index) => (
-            <StatCounter key={index} value={stat.value} label={stat.label} />
-          ))}
-        </div>
+    <Section className="border-y border-accent/10">
+      <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
+        {statsData.map((stat) => (
+          <StatCounter key={stat.label} value={stat.value} label={stat.label} />
+        ))}
       </div>
-    </section>
+    </Section>
   );
 }

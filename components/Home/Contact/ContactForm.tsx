@@ -2,6 +2,9 @@
 
 import { useState, FormEvent } from 'react'
 
+const FIELD =
+  'w-full rounded-2xl border border-accent/20 bg-[var(--color-surface)] px-4 py-3 text-base text-[var(--color-text-primary)] placeholder-[var(--color-text-secondary)] transition-all duration-300 focus:border-accent/50 focus:outline-none'
+
 export function ContactForm() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
@@ -34,16 +37,16 @@ export function ContactForm() {
 
   if (status === 'success') {
     return (
-      <div className="text-center py-8">
-        <p className="text-green-400 text-lg font-medium mb-2">
+      <div className="py-8 text-center">
+        <p className="mb-2 text-lg font-medium text-green-400">
           ✓ Message sent!
         </p>
-        <p className="text-zinc-400 text-sm">
+        <p className="text-sm text-[var(--text-muted)]">
           Thanks! I&apos;ll get back to you soon.
         </p>
         <button
           onClick={() => setStatus('idle')}
-          className="mt-4 text-sm text-violet-400 hover:text-violet-300 transition-colors"
+          className="mt-4 text-sm text-[var(--text-accent)] transition-colors hover:text-[var(--text-heading)]"
         >
           Send another message
         </button>
@@ -52,7 +55,7 @@ export function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-[var(--spacing-md)]">
+    <form onSubmit={handleSubmit} className="flex flex-col gap-4">
       <div>
         <label htmlFor="name" className="sr-only">Name</label>
         <input
@@ -61,7 +64,7 @@ export function ContactForm() {
           name="name"
           placeholder="Your Name"
           required
-          className="w-full px-[var(--spacing-md)] py-[var(--spacing-md)] bg-[var(--color-surface)] border border-[#3E7BFA]/20 rounded-[var(--radius-2xl)] text-[var(--color-text-primary)] placeholder-[var(--color-text-secondary)] focus:outline-none focus:border-[#3E7BFA]/50 transition-all duration-300"
+          className={FIELD}
         />
       </div>
 
@@ -73,7 +76,7 @@ export function ContactForm() {
           name="email"
           placeholder="Email Address"
           required
-          className="w-full px-[var(--spacing-md)] py-[var(--spacing-md)] bg-[var(--color-surface)] border border-[#3E7BFA]/20 rounded-[var(--radius-2xl)] text-[var(--color-text-primary)] placeholder-[var(--color-text-secondary)] focus:outline-none focus:border-[#3E7BFA]/50 transition-all duration-300"
+          className={FIELD}
         />
       </div>
 
@@ -85,7 +88,7 @@ export function ContactForm() {
           placeholder="Your Message"
           required
           rows={5}
-          className="w-full px-[var(--spacing-md)] py-[var(--spacing-md)] bg-[var(--color-surface)] border border-[#3E7BFA]/20 rounded-[var(--radius-2xl)] text-[var(--color-text-primary)] placeholder-[var(--color-text-secondary)] focus:outline-none focus:border-[#3E7BFA]/50 transition-all duration-300 resize-none"
+          className={`${FIELD} resize-none`}
         />
       </div>
 
@@ -104,7 +107,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === 'loading'}
-        className="w-full py-[var(--spacing-md)] bg-[#3E7BFA] hover:bg-[#6095FF] text-[var(--color-text-on-accent)] font-medium rounded-[var(--radius-pill)] text-[var(--font-body-base)] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+        className="w-full rounded-full bg-accent py-3 text-base font-medium text-[var(--color-text-on-accent)] transition-all duration-300 hover:bg-accent-hover disabled:cursor-not-allowed disabled:opacity-50"
       >
         {status === 'loading' ? 'Sending...' : 'Send Message'}
       </button>
