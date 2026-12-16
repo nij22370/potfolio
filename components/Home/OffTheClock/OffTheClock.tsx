@@ -1,18 +1,13 @@
 "use client";
 import React from "react";
 import { motion } from "framer-motion";
-import { BiFootball, BiTrophy, BiMusic, BiMap, BiBrain } from "react-icons/bi";
+import { BiFootball, BiTrophy, BiMusic, BiMap } from "react-icons/bi";
 
 import Section from "@/components/shared/section";
 import { CARD, CARD_GRID, CARD_PADDING } from "@/lib/styles/surfaces";
 import { CARD_TEXT, CARD_TITLE, EYEBROW_TEXT, SECTION_HEADER_GAP } from "@/lib/styles/typography";
 
 const interests = [
-  {
-    icon: BiBrain,
-    title: "AI-Assisted Development",
-    description: "Passionate about integrating AI tools into frontend workflows, actively using Claude, ChatGPT, Gemini, and Perplexity for development, QA, and productivity."
-  },
   {
     icon: BiFootball,
     title: "Football",
