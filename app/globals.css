@@ -40,7 +40,7 @@
 }
 
 :root {
-  /* ── Spacing (MUST stay in :root — putting in @theme overrides Tailwind's spacing scale) ── */
+  /* ── Spacing (MUST stay in :root - putting in @theme overrides Tailwind's spacing scale) ── */
   --spacing-xs: 4px;
   --spacing-sm: 6px;
   --spacing-md: 8px;

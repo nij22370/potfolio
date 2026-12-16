@@ -15,11 +15,11 @@ const font = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Sandesh Dhakal — Frontend Developer",
+  title: "Sandesh Dhakal - Frontend Developer",
   description:
     "Frontend Developer based in Lalitpur, Nepal. Building responsive, interactive web experiences with Next.js, React, TypeScript, and Tailwind CSS.",
   openGraph: {
-    title: "Sandesh Dhakal — Frontend Developer",
+    title: "Sandesh Dhakal - Frontend Developer",
     description:
       "Frontend Developer based in Lalitpur, Nepal. Building responsive, interactive web experiences with Next.js, React, TypeScript, and Tailwind CSS.",
   },
