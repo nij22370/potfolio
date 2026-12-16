@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect } from "react";
+import React, { useEffect, type MouseEvent } from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { BsArrowRight } from "react-icons/bs";
@@ -11,6 +11,11 @@ const Hero = () => {
   useEffect(() => {
     AOS.refresh();
   }, []);
+
+  const handleViewWork = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   return (
     <div id="home" className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-[var(--color-canvas)] py-24 text-[var(--color-text-primary)]">
@@ -64,14 +69,16 @@ const Hero = () => {
           transition={{ duration: 0.5, delay: 0.45, ease: "easeOut" }}
           className="mt-8 flex flex-col items-center gap-3 sm:flex-row"
         >
-          <motion.button
+          <motion.a
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
+            href="#projects"
+            onClick={handleViewWork}
             className="cursor-pointer rounded-full bg-accent px-6 py-3 text-base font-medium text-[var(--color-text-on-accent)] transition-all duration-300 hover:bg-accent-hover"
           >
             <span>View my work</span>
             <BsArrowRight className="inline-block ml-2 w-5 h-5" />
-          </motion.button>
+          </motion.a>
           <motion.a
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
